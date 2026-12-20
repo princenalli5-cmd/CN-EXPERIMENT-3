@@ -28,8 +28,8 @@ This project demonstrates basic network communication using connectionless socke
 ```text
 UDP-Client-Server/
 │
-├── UDP_client.py
-├── UDP_server.py
+├── UDP-CLIENT.py
+├── UDP-SERVER.py
 └── README.md
 ```
 
@@ -59,7 +59,7 @@ cd UDP-Client-Server
 Open the first terminal and execute:
 
 ```bash
-python UDP_server.py
+python UDP-SERVER.py
 ```
 
 Expected output:
@@ -74,7 +74,7 @@ Waiting for client messages...
 Open another terminal and execute:
 
 ```bash
-python UDP_client.py
+python UDP-CLIENT.py
 ```
 
 Expected output:
